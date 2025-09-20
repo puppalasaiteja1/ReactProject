@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "name": "Sai Teja",
+      "id": "2",
+      "phone": "6301769305",
+      "email": "puppalasaiteja8@gmail.com",
+      "website": "fox",
+      "address": "Hyderabad",
+      "company": "Google"
+    }
+  ]
+}
