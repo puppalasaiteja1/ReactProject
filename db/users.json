@@ -1,13 +1,22 @@
 {
   "users": [
     {
+      "name": "Puppala Sai Teja",
+      "id": "43",
+      "phone": "06301769305",
+      "email": "puppalasaiteja8@gmail.com",
+      "website": "agd",
+      "address": "1-51madhapur",
+      "company": "vds"
+    },
+    {
       "id": "2",
-      "name": "Sai Teja",
+      "name": "Sai",
       "phone": "6301769305",
       "email": "puppalasaiteja8@gmail.com",
-      "website": "fox",
-      "address": "Hyderabad",
-      "company": "Google"
+      "website": "3r",
+      "address": "1-51 mamidalapally,karimnagar",
+      "company": "fw"
     }
   ]
 }
